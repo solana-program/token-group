@@ -50,10 +50,10 @@ token groups, which can all overlap with each other and share common tooling.
 
 All of the following instructions are listed in greater detail in the source code.
 
-- [`InitializeGroup`](https://github.com/solana-labs/solana-program-library/blob/master/token-group/interface/src/instruction.rs#L22)
-- [`UpdateGroupMaxSize`](https://github.com/solana-labs/solana-program-library/blob/master/token-group/interface/src/instruction.rs#L33)
-- [`UpdateGroupAuthority`](https://github.com/solana-labs/solana-program-library/blob/master/token-group/interface/src/instruction.rs#L42)
-- [`InitializeMember`](https://github.com/solana-labs/solana-program-library/blob/master/token-group/interface/src/instruction.rs#L51)
+- [`InitializeGroup`](https://github.com/solana-program/token-group/blob/main/interface/src/instruction.rs#L52)
+- [`UpdateGroupMaxSize`](https://github.com/solana-program/token-group/blob/main/interface/src/instruction.rs#L64)
+- [`UpdateGroupAuthority`](https://github.com/solana-program/token-group/blob/main/interface/src/instruction.rs#L72)
+- [`InitializeMember`](https://github.com/solana-program/token-group/blob/main/interface/src/instruction.rs#L80)
 
 #### Initialize Group
 
