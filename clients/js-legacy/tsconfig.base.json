@@ -3,14 +3,13 @@
     "compilerOptions": {
         "target": "ESNext",
         "module": "ESNext",
-        "moduleResolution": "Node",
+        "moduleResolution": "bundler",
         "esModuleInterop": true,
         "isolatedModules": true,
         "noEmitOnError": true,
         "resolveJsonModule": true,
         "strict": true,
         "stripInternal": true,
-        "ignoreDeprecations": "6.0",
         "types": ["node"]
     }
 }
