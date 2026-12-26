@@ -86,9 +86,9 @@ pub enum TokenGroupInstruction {
     ///
     ///   0. `[w]`  Member
     ///   1. `[]`   Member mint
-    ///   1. `[s]`  Member mint authority
-    ///   2. `[w]`  Group
-    ///   3. `[s]`  Group update authority
+    ///   2. `[s]`  Member mint authority
+    ///   3. `[w]`  Group
+    ///   4. `[s]`  Group update authority
     InitializeMember(InitializeMember),
 }
 impl TokenGroupInstruction {
